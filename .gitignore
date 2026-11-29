@@ -1,0 +1,15 @@
+﻿# Build output
+bin/
+obj/
+
+# User-specific IDE files
+.vs/
+*.user
+
+# Local environment / secrets — NEVER commit these
+appsettings.Development.json
+appsettings.*.local.json
+*.env
+
+# Logs and temp
+*.log
